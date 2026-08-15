@@ -198,3 +198,77 @@ body {
   line-height: 1.4;
   text-align: center;
 }
+
+/*
+  The footer uses the same blue as the hero section to create visual
+  consistency between the beginning and end of the page. The link also
+  changes to pink when hovered over, repeating the hover effect used in
+  the hero section.
+*/
+.site-footer {
+ display: block;
+  width: 100%;
+  padding: 0;
+  background: none;
+}
+
+.back-to-top {
+  padding: 12px 18px;
+
+  border: 2px solid var(--cream);
+  color: var(--cream);
+
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-decoration: none;
+  text-transform: uppercase;
+
+  cursor: pointer;
+}
+
+.back-to-top:hover {
+  background-color: var(--pink);
+  border-color: var(--pink);
+  color: var(--black);
+}
+
+
+/*
+  The GitHub profile link is placed in a separate light-coloured area
+  above the blue footer navigation. This visually separates the external
+  profile link from the internal back-to-top control.
+*/
+
+.github-area {
+  padding: 32px;
+  background-color: var(--cream);
+  text-align: center;
+}
+
+.github-link {
+  color: var(--blue);
+
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.github-link:hover {
+  color: var(--pink);
+}
+
+/*
+  The bottom navigation repeats the blue used in the hero section,
+  visually connecting the beginning and end of the page.
+*/
+
+.footer-navigation {
+  padding: 48px 32px;
+  background-color: var(--blue);
+
+  display: flex;
+  justify-content: center;
+}
