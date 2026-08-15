@@ -5,6 +5,10 @@
   --yellow: #f4ed00;
   --blue: #102c87;
   --pink: #ff5c7a;
+
+  --soft-yellow: #e9e08e;
+  --soft-blue: #9cbdff;
+  --soft-pink: #ffabbe;
 }
 
 /*
@@ -125,4 +129,47 @@ body {
   align-self: flex-end;
   border: 2px solid var(--cream);
   padding: 8px 16px;
+}
+
+#review {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 32px;
+}
+#review > h2 {
+  margin-bottom: 48px;
+  color: var(--pink);
+  font-size: 48px;
+  line-height: 1;
+}
+/*
+  Each question and answer is presented as a separate visual group.
+  The spacing and subtle border help users distinguish the responses
+  without making the page feel crowded or overly decorative.
+*/
+.response {
+  margin-bottom: 24px;
+  padding: 32px;
+
+  border: 1px solid #cfc7b8;
+  border-radius: 16px;
+}
+/*
+  MDN reference: :nth-of-type()
+  https://developer.mozilla.org/en-US/docs/Web/CSS/:nth-of-type
+
+  The nth-of-type selector applies a repeating sequence of soft colours
+  to the response sections. These colours connect the research content
+  to the hero palette while remaining light enough for comfortable reading.
+*/
+.response:nth-of-type(3n + 1) {
+  background-color: var(--soft-yellow);
+}
+
+.response:nth-of-type(3n + 2) {
+  background-color: var(--soft-blue);
+}
+
+.response:nth-of-type(3n) {
+  background-color: var(--soft-pink);
 }
