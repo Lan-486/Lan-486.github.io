@@ -86,6 +86,9 @@ body {
 */
 .hero-name {
   color: var(--pink);
+  display: block;
+  text-decoration: none;
+  cursor: pointer;
 }
 
 .hero-name2 {
