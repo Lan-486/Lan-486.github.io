@@ -173,3 +173,28 @@ body {
 .response:nth-of-type(3n) {
   background-color: var(--soft-pink);
 }
+
+/*
+  The image uses the available width of its response card while retaining
+  its original proportions. A maximum width prevents it from becoming
+  excessively large on wide screens.
+*/
+.response-media {
+  max-width: 800px;
+  margin: 28px auto 0;
+}
+
+.response-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.response-media figcaption {
+  margin-top: 10px;
+  color: #4d4d4d;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: center;
+}
