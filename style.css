@@ -28,7 +28,9 @@ body {
   MDN references: Using CSS gradients
   https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_images/Using_CSS_gradients
 
-  A linear gradient divides the background into two colour areas. This is intended to communicate the strong colour contrast that I noticed in the original interactive experience.
+  A linear gradient divides the background into two colour areas.
+   This is intended to communicate the strong colour contrast that
+    I noticed in the original interactive experience.
 */
  background: linear-gradient(to right,
      
