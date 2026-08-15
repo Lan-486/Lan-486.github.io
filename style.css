@@ -1,15 +1,123 @@
 
-        .mainHeading {
-            color: blue;
-        }
-        #uniqueParagraph {
-            background-color: black;
-            width: 350px;
-            height: 500px;
-            color: white;
-            margin: auto;
-            line-height: 500px;
-            border-width: 10px;
-            border-style: solid;
-            border-color: rgb(0, 112, 112);
-        }
+        :root {
+  --black: #111111;
+  --cream: #ece2c4;
+  --yellow: #f4ed00;
+  --blue: #102c87;
+  --pink: #ff5c7a;
+}
+
+/*
+  MDN reference: Fundamental text and font styling
+  https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Fundamentals
+
+  The body selector establishes the default colours and typeface for the
+  page. A sans-serif font was selected to keep the text direct and easy
+  to read, while also supporting the bold visual style of the website.
+*/
+body {
+  background-color: var(--cream);
+  color: var(--black);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero{
+ min-height: 100vh;
+ padding: 32px;
+/*
+  MDN references: Using CSS gradients
+  https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_images/Using_CSS_gradients
+
+  A linear gradient divides the background into two colour areas. This is intended to communicate the strong colour contrast that I noticed in the original interactive experience.
+*/
+ background: linear-gradient(to right,
+     
+   var(--cream) 0%,
+    var(--yellow) 65%,
+    var(--yellow) 65%,
+    var(--blue) 100%
+ );
+   /*
+    MDN reference: Flexbox
+    https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox
+
+    Flexbox is used here because the hero content follows one vertical
+    direction. The heading stays near the top while the scroll message
+    is placed at the bottom. This creates clear visual hierarchy without
+    changing the semantic order of the HTML.
+  */
+ display: flex;
+ flex-direction: column;
+ justify-content: space-between;
+}
+
+.hero-label {
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/*
+  The large heading reflects my first impression of Palat 2023, where
+  oversized typography immediately attracts attention. A short line
+  height and negative letter spacing make the heading feel compact
+  and visually expressive.
+*/
+.hero-heading {
+  margin: 0;
+  font-size: 112px;
+  line-height: 0.85;
+  font-weight: bold;
+  letter-spacing: -6px;
+}
+
+/*
+  MDN reference: :hover
+  https://developer.mozilla.org/en-US/docs/Web/CSS/:hover
+
+  The hover pseudo-class changes the two main heading lines to pink
+  when the user's pointer is positioned over the text. This adds a
+  simple visual response inspired by the colour interactions of the
+  Palat 2023 website without making the heading clickable.
+*/
+.hero-name {
+  color: var(--pink);
+}
+
+.hero-name2 {
+  width: fit-content;
+  cursor: default;
+}
+
+.hero-name2:hover {
+  color: var(--pink);
+}
+/*
+  MDN reference: display
+  https://developer.mozilla.org/en-US/docs/Web/CSS/display
+
+  A span is normally an inline element. Changing each span to block
+  places every part of the heading on a separate line while keeping
+  the heading inside one semantic h1 element.
+*/
+.hero-heading span {
+  display: block;
+}
+/* align-self places the scroll message at the right side of the flex
+  container. The border makes the instruction more visible against the
+  blue background. It remains a paragraph rather than a link, so the
+  box is informational and cannot be clicked.
+*/
+.scroll {
+  margin: 0;
+  color: var(--pink);
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  cursor: default;
+  align-self: flex-end;
+  border: 2px solid var(--cream);
+  padding: 8px 16px;
+}
